@@ -1,0 +1,14 @@
+{
+  "private": true,
+  "name": "retofrontend-workspace",
+  "workspaces": [
+    "RetoFrontEnd-Playwright-main"
+  ],
+  "scripts": {
+    "test": "npm --prefix RetoFrontEnd-Playwright-main test",
+    "test:debug": "npm --prefix RetoFrontEnd-Playwright-main run test:debug",
+    "test:watch": "npm --prefix RetoFrontEnd-Playwright-main run test:watch",
+    "test:tags": "npm --prefix RetoFrontEnd-Playwright-main run test:tags",
+    "test:report": "npm --prefix RetoFrontEnd-Playwright-main run test:report"
+  }
+}

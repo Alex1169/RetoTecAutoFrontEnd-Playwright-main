@@ -1,0 +1,29 @@
+{
+  "name": "retofrontend-playwright",
+  "version": "1.0.0",
+  "description": "Playwright + Cucumber BDD Testing Framework for Sauce Demo E-commerce",
+  "main": "index.js",
+  "scripts": {
+    "test": "cucumber-js --require tests/steps/**/*.js --format progress --format html:cucumber-report.html --format json:cucumber-report.json tests/features",
+    "test:debug": "cucumber-js --require tests/steps/**/*.js --format progress tests/features",
+    "test:watch": "cucumber-js --require tests/steps/**/*.js --watch --format progress tests/features",
+    "test:tags": "cucumber-js --require tests/steps/**/*.js tests/features --tags",
+    "test:report": "start cucumber-report.html",
+    "pretest": "echo ✓ Starting test suite...",
+    "posttest": "echo ✓ Test execution completed"
+  },
+  "keywords": [],
+  "author": "César Chivilches",
+  "license": "ISC",
+  "engines": {
+    "node": ">=18.0.0",
+    "npm": ">=9.0.0"
+  },
+  "devDependencies": {
+    "@cucumber/cucumber": "^10.0.0",
+    "@faker-js/faker": "^9.7.0",
+    "@playwright/test": "^1.59.1",
+    "@types/node": "^25.6.0"
+  },
+  "dependencies": {}
+}

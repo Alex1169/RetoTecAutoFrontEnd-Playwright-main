@@ -1,0 +1,37 @@
+{
+    "default": {
+        "paths": [
+            "tests/features/"
+        ],
+        "require": [
+            "tests/steps/*.js"
+        ],
+        "requireModule": [],
+        "format": [
+            "progress-bar",
+            "html:cucumber-report.html",
+            "json:cucumber-report.json",
+            "summary"
+        ],
+        "formatOptions": {
+            "snippetInterface": "async-await",
+            "colorsEnabled": true,
+            "theme": {
+                "'failed step'": ["red", "bold"],
+                "'pending step'": ["yellow"],
+                "'passed step'": ["green"],
+                "'skipped step'": ["cyan"],
+                "'undefined step'": ["magenta"],
+                "stepKeyword": ["cyan"],
+                "tagline": ["gray"]
+            }
+        },
+        "parallel": 1,
+        "strict": true,
+        "dryRun": false,
+        "failFast": false,
+        "tags": "",
+        "timeout": 30000,
+        "publish": false
+    }
+}
